@@ -1,0 +1,21 @@
+{
+  "name": "welearn-web",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "welearn 网页版：Bun + Elysia 后端 + 原生前端",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "demo": "WLEARN_DEMO=1 bun src/index.ts",
+    "smoke": "bun run scripts/smoke.ts",
+    "e2e": "bun run scripts/e2e.ts"
+  },
+  "dependencies": {
+    "elysia": "^1.4.10"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
